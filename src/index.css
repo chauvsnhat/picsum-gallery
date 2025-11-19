@@ -1,0 +1,23 @@
+html, body, #root {
+  height: 100%;
+  background: linear-gradient(to bottom right, #fefefe, #e2f0ff); /* nhạt hơn và sáng hơn */
+}
+
+.loading-skeleton {
+  background: linear-gradient(90deg, rgba(0,0,0,0.05) 25%, rgba(0,0,0,0.12) 37%, rgba(0,0,0,0.05) 63%);
+  background-size: 400% 100%;
+  animation: shine 1.4s ease infinite;
+  border-radius: 0.375rem; /* bo tròn skeleton */
+}
+
+@keyframes shine {
+  0% { background-position: 200% 0 }
+  100% { background-position: -200% 0 }
+}
+
+/* Hover nhẹ cho các Link */
+a:hover {
+  color: #1f2937; /* xám đậm hơn */
+  text-decoration: underline;
+  transition: 0.2s;
+}
